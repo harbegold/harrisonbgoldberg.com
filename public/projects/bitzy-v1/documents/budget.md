@@ -17,6 +17,6 @@ These are selected quoted item prices from the private power/wiring ledger, not 
 
 ## Current work
 
-V1 remains an active built prototype. Spending and engineering priorities are documenting the as-built configuration, qualifying the existing tooling, investigating intermittent control/electrical behavior and measuring positioning and load performance. The separate motor-variant budget is excluded from this V1 release.
+Bitzy V1 was built and moving, as shown in the September 2026 video. It was difficult to keep running, and power was a big issue, so I moved on to V2, V3 and now V4. V1 is torn down for now while I work on V4. I can and will bring it back eventually to show the before and after. The budgets of the later versions are excluded from this V1 release.
 
 AI-assisted workflows supported the creation of this project.

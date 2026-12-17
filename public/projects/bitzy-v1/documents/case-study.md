@@ -1,6 +1,6 @@
 # Bitzy V1: from kinematics to moving hardware
 
-**Built prototype; control refinement and physical qualification ongoing.**
+**Prototype built and demonstrated; torn down while V4 is in progress, with plans to bring it back.**
 
 ## Engineering question
 
@@ -28,6 +28,6 @@ The September 9 replay update uses synchronized cubic joint interpolation with q
 
 The 30-second silent demo shows manual module assembly and coordinated movement of the built prototype. Some assembly segments are sped up. The earlier CAD animation and dimensioned sketches are explicitly historical. Neither video is a quantitative acceptance test.
 
-Next: audit the as-built revision, qualify each tool and its TCP, measure repeated approaches and payload behavior, and investigate intermittent joint/serial faults. Bitzy V1 remains active. A separate proposed motor-driven arm is at the planning stage and contributes no achieved results to this page.
+Bitzy V1 was built and moving, as shown in the September 2026 video. It was difficult to keep running, and power was a big issue, so I moved on to V2, V3 and now V4. V1 is torn down for now while I work on V4. I can and will bring it back eventually to show the before and after. V4 is a separate arm and contributes no achieved results to this page.
 
 AI-assisted workflows supported the creation of this project. My Python work is carried out entirely through AI-assisted workflows using Claude Code and Codex.

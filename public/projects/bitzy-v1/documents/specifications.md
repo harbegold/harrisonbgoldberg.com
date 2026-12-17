@@ -4,7 +4,7 @@ Nominal values identify their revision and are separate from measured performanc
 
 | Item | Public reference |
 |---|---|
-| Project stage | Built prototype; control refinement and physical qualification ongoing. |
+| Project stage | Prototype built and demonstrated; torn down while V4 is in progress, with plans to bring it back. |
 | Project start | June 2026; current public review September 10, 2026 |
 | Arm architecture | Five controlled arm axes; six arm servos because the shoulder uses a synchronized pair |
 | Current servo record | DS5160SSG shoulder pair and elbow; MS24 replacements reported at base yaw and both wrist axes |

@@ -1,5 +1,11 @@
 # Portfolio Change Log
 
+## 2026-12-17 01:58 -0700 · win · claude · claude/bitzy-v1-status-2026-12-17 → main
+- Files: public/projects/bitzy-v1/ (index, README, portfolio.json, case study, budget, specifications, website copies, manifest), data/bitzy-v1.ts, api/chat.ts.
+- Change (Harry's words): V1 was built and moving, is torn down while he works on V4, was difficult to keep running with power a big issue, which led to V2, V3 and V4; it will be brought back eventually for a before and after. Replaces every "is moving" / "remains active" statement.
+- Not changed: the September 2026 PDFs (two lines still say built and active / qualification ongoing) and the dated AI and gripper sections; the page says they record V1 as of September 2026.
+- Validation: tsc --noEmit, vite build, local page and card viewed, no overflow; manifest hashes match the Git bytes. No dependencies installed.
+
 ## 2026-10-27 17:22 -0700 · win · codex · codex/mobile-layout-fix-2026-10-19
 - Files: App.tsx.
 - Change: Harry requests exact RESUME and FULL PORTFOLIO buttons immediately on the first page. Promoted them to two filled buttons directly below the name, before the biography; RESUME opens the existing PDF, FULL PORTFOLIO scrolls to the complete Projects section. Also made RESUME the fixed-header action and kept tablet navigation collapsed below 1024 px so the action has room.

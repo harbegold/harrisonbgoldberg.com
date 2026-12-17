@@ -1,6 +1,6 @@
 {
   "project": "Bitzy V1",
-  "edition": "Public portfolio 2026-09-10; Python workflow clarification 2026-09-11; local AI decision update 2026-09-14; gripper module update 2026-09-15; responsive layout fixes 2026-10-19",
+  "edition": "Public portfolio 2026-09-10; Python workflow clarification 2026-09-11; local AI decision update 2026-09-14; gripper module update 2026-09-15; responsive layout fixes 2026-10-19; V1 torn down for V4 status update 2026-12-17",
   "generated": "2026-09-10T18:20:09.080231-07:00",
   "scope": "Selected documentation and web presentation only. No editable engineering, manufacturing or control assets.",
   "files": [
@@ -41,23 +41,23 @@
     },
     {
       "path": "documents/budget.html",
-      "bytes": 2321,
-      "sha256": "3299eac2fd8f178057c4ce90673bd7459dad01c02447ad7c27c83087711cf120"
+      "bytes": 2348,
+      "sha256": "679e318375a6f423750280fdda72255fb4ef01d0ba3b731741dfd798f3ced88a"
     },
     {
       "path": "documents/budget.md",
-      "bytes": 1553,
-      "sha256": "5d1ffa1fbbc1bb2dc18971bcc11aa96147df82217c6b02f174a7939c2c369e6b"
+      "bytes": 1580,
+      "sha256": "fa65001eabfcf68d3067ab1f47717f625b98698ecb9ad6e67e6a8a8aa9910d67"
     },
     {
       "path": "documents/case-study.html",
-      "bytes": 4001,
-      "sha256": "bddcb7e7573b062ba2858e50cfbc362d56560c3cb1b8ee3eeb3acabe42f6076f"
+      "bytes": 4075,
+      "sha256": "e30d7003f740c00294372ac743bc88f6c5424f6fb8b69180fa6f2b0069dd1985"
     },
     {
       "path": "documents/case-study.md",
-      "bytes": 3325,
-      "sha256": "303ce24552baae1592b033eaf0c13f84b94684e09eb452f317f0d99e554d68f5"
+      "bytes": 3399,
+      "sha256": "b9fcca0ca08a00582464993e7e05b15b2b69cdfe6f5b56c52b0416b07593055c"
     },
     {
       "path": "documents/document-register.html",
@@ -71,13 +71,13 @@
     },
     {
       "path": "documents/specifications.html",
-      "bytes": 3008,
-      "sha256": "c31b81a031cc42da984baa020073db1d9031eaa07f43502ad808bfe25e3747df"
+      "bytes": 3034,
+      "sha256": "352ec83d0f38262412d30b77bdb7f10f7fb45dcb16d27aea7dddc8b128171ae9"
     },
     {
       "path": "documents/specifications.md",
-      "bytes": 2007,
-      "sha256": "9c82d856a3911a1bc2958590617de8da09f817f558ab529fd427cbed558ae7ef"
+      "bytes": 2033,
+      "sha256": "a430b16ab79638a23a3bdf937e9f68d8650c3efbba607c8ba86e50774d640498"
     },
     {
       "path": "documents/validation.html",
@@ -101,8 +101,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 23894,
-      "sha256": "4a791fe273a8b42933d46be3e303baadb9b2c5e716bfb0f4a22a00c60678b5a4"
+      "bytes": 24164,
+      "sha256": "317263e9a93baf9bc852c6b117cb7a40e4cdcfc8b38f7d3b70cf4fb5b7cd42db"
     },
     {
       "path": "media/assembly-review-1.png",
@@ -281,13 +281,13 @@
     },
     {
       "path": "portfolio.json",
-      "bytes": 6139,
-      "sha256": "0af229b0d99af38e0f5b8bee46d345ba4117c35a6bec6daeaaccce41f4c852aa"
+      "bytes": 6191,
+      "sha256": "afa6f313adfed5a591f1c008789ad037a5b0c8f7db7a339fab42142f8806a05b"
     },
     {
       "path": "README.md",
-      "bytes": 2066,
-      "sha256": "af793188d1d8db17c9deff31ec6bcfd612e5fbed69a908147d6f42576f5fed49"
+      "bytes": 2107,
+      "sha256": "7604d80e5d9c3847d16ba4f9dd3b1b510ffcb58eb7b77a4fbfc4ef18212c983c"
     },
     {
       "path": "RIGHTS.html",
@@ -302,12 +302,12 @@
     {
       "path": "website/bitzy-v1.ts",
       "bytes": 5226,
-      "sha256": "621c2aad2509d24eaf8994ef6f29c6df5418a4081d430df876a36a55d159c33a"
+      "sha256": "862a76b2865ec9e88ff47709812f044e5a42ad4a3b8ed15f3afc1584d33b5802"
     },
     {
       "path": "website/chat-summary.md",
-      "bytes": 3465,
-      "sha256": "bb55683730f229bf23722dbc47d439e9ec45c1a56ae3162f00539e75ca4ff70b"
+      "bytes": 3946,
+      "sha256": "007ce7c8fba90a75bbd84f9dd0d9a61768b3aa6c7fef108dbdc5cb47f7e62652"
     },
     {
       "path": "website/INTEGRATION.md",
@@ -316,8 +316,8 @@
     },
     {
       "path": "website/project-entry.json",
-      "bytes": 4046,
-      "sha256": "67bae2e8d81fa42d0bc57757d0d82ab7932c662595e764180833a46b6b5e8b02"
+      "bytes": 4244,
+      "sha256": "4c18497672748883f0fb8b7ac9cfcb150f6162301aad0c057d1a91729e7e929d"
     }
   ]
 }

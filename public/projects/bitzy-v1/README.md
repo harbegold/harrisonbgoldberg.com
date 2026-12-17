@@ -6,7 +6,7 @@
 
 ![Physical Bitzy V1 prototype](media/bitzy-v1-prototype.jpg)
 
-Built prototype; control refinement and physical qualification ongoing. The current five-axis arm is built and moving. Its latest gripper and screwdriver CAD revisions have completed digital checks; physical qualification remains ongoing.
+Bitzy V1 was built and moving, as shown in the September 2026 video. It was difficult to keep running, and power was a big issue, so I moved on to V2, V3 and now V4. V1 is torn down for now while I work on V4. I can and will bring it back eventually to show the before and after.
 
 AI-assisted workflows supported the creation of this project.
 
